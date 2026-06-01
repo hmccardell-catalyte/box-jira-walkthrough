@@ -1,0 +1,10 @@
+# Our .env files
+.env
+.env.*
+!.env.example
+
+# Python virtual environment files and directories
+venv/
+env/
+.venv/
+ENV/
