@@ -1,0 +1,221 @@
+{
+    "issues": [
+        {
+            "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+            "id": "10007",
+            "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/issue/10007",
+            "key": "SCRUM-8",
+            "fields": {
+                "summary": "Facilitate Box Git Workshop",
+                "created": "2026-05-21T14:48:18.759-0500",
+                "description": "Following the creation of the curriculum, this task covers the delivery and facilitation of the *Box Git Workshop*. The goal is to provide a hands-on, interactive session where participants can practice version control workflows in a safe environment, build confidence with Git commands, and align on our team's specific branching and merging strategies.\n\nh2. Objectives\n\n* Deliver the finalized Git curriculum to the target audience.\n* Guide participants through live repository exercises, such as creating pull requests and resolving merge conflicts.\n* Provide real-time troubleshooting for any environment or command-line issues.\n* Ensure the session is recorded and supplementary materials are distributed for future onboarding or reference.\n\nh2. Action Items / Tasks\n\n* [ ] *Pre-Session Comms:* Send a reminder to all attendees 24-48 hours prior, verifying they have Git installed and access to the necessary repository platforms (e.g., GitHub, GitLab).\n* [ ] *Environment Check:* Verify that all dummy repositories, branch protections, and meeting links are functioning correctly before the session begins.\n* [ ] *Facilitate Session:* Host the live workshop, balancing instructional time with hands-on practice.\n* [ ] *Exercise Support:* Monitor the chat and assist attendees who encounter errors during the hands-on exercises (e.g., detached HEAD states, rebase conflicts).\n* [ ] *Record:* Ensure the session is actively recording from the start.\n* [ ] *Post-Session Follow-up:* Distribute the recording, slide deck, Git cheat sheets, and a link to a feedback survey to all participants.\n\nh2. Acceptance Criteria (Definition of Done)\n\n* *Workshop completed:* The live Git session was successfully facilitated.\n* *Recording distributed:* The video recording and all reference cheat sheets have been shared with the team.\n* *Questions resolved:* Any complex Git scenarios or questions raised during the session have been addressed and documented.\n\n*Additional Context / Links*\n\n* *Link to Curriculum Ticket:* [Insert Jira Link to \"Create Curriculum\" Task]\n* *Link to Dummy Repositories:* [Insert GitHub/GitLab/Bitbucket Links]\n* *Link to Git Cheat Sheet:* [Insert Confluence/Drive Link]\n* *Meeting Link:* [Insert Zoom/Teams Link]\n* *Date & Time of Session:* [Insert Date/Time]\n* *Teaching Assistants / Co-hosts:* [Insert Names]",
+                "assignee": null,
+                "priority": {
+                    "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/priority/3",
+                    "iconUrl": "https://jira-python-workshop-hm.atlassian.net/images/icons/priorities/medium_new.svg",
+                    "name": "Medium",
+                    "id": "3"
+                },
+                "updated": "2026-05-26T13:21:50.000-0500",
+                "status": {
+                    "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/status/10002",
+                    "description": "",
+                    "iconUrl": "https://jira-python-workshop-hm.atlassian.net/images/icons/statuses/generic.png",
+                    "name": "Done",
+                    "id": "10002",
+                    "statusCategory": {
+                        "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/statuscategory/3",
+                        "id": 3,
+                        "key": "done",
+                        "colorName": "green",
+                        "name": "Done"
+                    }
+                }
+            }
+        },
+        {
+            "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+            "id": "10006",
+            "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/issue/10006",
+            "key": "SCRUM-7",
+            "fields": {
+                "summary": "Create Curriculum for Box Git Workshop",
+                "created": "2026-05-21T14:48:07.794-0500",
+                "description": "Here is the template for the Git workshop curriculum task. You can copy and paste this directly into Jira and update the bracketed information.\n\nh2. Description\n\nAs part of the Box initiative, we are organizing a dedicated Git Workshop. The purpose of this task is to design, draft, and finalize a comprehensive curriculum that will guide the session. The curriculum should focus on practical version control workflows, best practices, and collaborative coding scenarios relevant to our team's daily operations.\n\nh2. Objectives\n\n* Define the core Git concepts and workflows to be covered (e.g., branching, merging, resolving conflicts, pull requests).\n* Create a structured syllabus outlining the topics and progression.\n* Develop hands-on, interactive repository exercises to build muscle memory and confidence.\n* Compile all necessary slide decks, documentation, and reference cheat sheets.\n\nh2. Action Items / Tasks\n\n* [ ] *Define Scope:* Identify the target audience's current proficiency and finalize the scope (e.g., Command Line vs. GUI tools, basics vs. advanced rebasing).\n* [ ] *Draft Syllabus:* Outline the high-level modules, such as \"Git Basics,\" \"Branching Strategies,\" and \"Collaborative Workflows (GitHub/GitLab/Bitbucket).\"\n* [ ] *Create Presentation:* Draft the slide deck or primary visual materials to explain version control concepts (like the working tree, staging area, and commit history).\n* [ ] *Develop Exercises:* Set up dummy repositories and write step-by-step instructions for hands-on exercises (e.g., intentionally creating and resolving a merge conflict).\n* [ ] *Peer Review:* Have a senior engineer or Git Subject Matter Expert (SME) review the curriculum and exercises for clarity and accuracy.\n* [ ] *Finalize Materials:* Incorporate feedback, finalize the slides, and package all resources in a centralized location.\n\nh2. Acceptance Criteria (Definition of Done)\n\n* *Syllabus approved:* The high-level outline has been reviewed and approved by engineering leadership or stakeholders.\n* *Materials completed:* All presentation slides, scripts, and cheat sheets are finished.\n* *Exercises tested:* Dummy repositories are configured, and the exercise steps have been tested for accuracy.\n* *Resources centralized:* All files, repo links, and documentation are attached to or linked within this Jira ticket.\n\n*Additional Context / Links*\n\n* *Target Audience Level:* [e.g., Beginners, Refresher for Intermediate Users]\n* *Target Workshop Date:* [Insert Date]\n* *Link to Course Material Folder:* [Insert Confluence/Drive Link]\n* *Link to Dummy Exercise Repositories:* [Insert GitHub/GitLab/Bitbucket Links]\n* *Assigned Instructor(s):* [Insert Name(s)]",
+                "assignee": null,
+                "priority": {
+                    "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/priority/3",
+                    "iconUrl": "https://jira-python-workshop-hm.atlassian.net/images/icons/priorities/medium_new.svg",
+                    "name": "Medium",
+                    "id": "3"
+                },
+                "updated": "2026-05-26T13:21:11.239-0500",
+                "status": {
+                    "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/status/10002",
+                    "description": "",
+                    "iconUrl": "https://jira-python-workshop-hm.atlassian.net/images/icons/statuses/generic.png",
+                    "name": "Done",
+                    "id": "10002",
+                    "statusCategory": {
+                        "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/statuscategory/3",
+                        "id": 3,
+                        "key": "done",
+                        "colorName": "green",
+                        "name": "Done"
+                    }
+                }
+            }
+        },
+        {
+            "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+            "id": "10005",
+            "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/issue/10005",
+            "key": "SCRUM-6",
+            "fields": {
+                "summary": "Facilitate Box Python Workshop",
+                "created": "2026-05-21T14:47:51.522-0500",
+                "description": "Here is the template for the task to actually run the Python workshop. You can copy and paste this into Jira and update the bracketed information.\n\nh2. Description\n\nFollowing the development of the workshop curriculum, this task covers the actual delivery and facilitation of the *Box Python Workshop*. The goal is to provide an engaging, hands-on learning experience for the team, ensuring participants can successfully set up their environments and complete the practical coding exercises.\n\nh2. Objectives\n\n* Deliver the finalized Python curriculum to the target audience.\n* Guide participants through hands-on coding exercises and provide real-time troubleshooting.\n* Foster an inclusive learning environment where questions are encouraged.\n* Ensure all session artifacts (recordings, code snippets) are captured for future reference.\n\nh2. Action Items / Tasks\n\n* [ ] *Pre-Session Comms:* Send a reminder to all attendees 24-48 hours prior, including instructions for any necessary software setup (e.g., Python installation, IDE setup).\n* [ ] *Environment Check:* Do a dry run of the presentation tech, meeting links, and the coding environment.\n* [ ] *Facilitate Session:* Host the live workshop, keeping a close eye on time management across the different modules.\n* [ ] *Exercise Support:* Monitor the chat and assist attendees who get stuck during the hands-on coding portions (consider assigning a \"Teaching Assistant\" if the group is large).\n* [ ] *Record:* Start the recording at the beginning of the session.\n* [ ] *Post-Session Follow-up:* Send a wrap-up message to participants with the recording link, the final completed code repository, and a link to the feedback survey.\n\nh2. Acceptance Criteria (Definition of Done)\n\n* *Workshop completed:* The live session was successfully hosted and attended.\n* *Recording distributed:* The video recording and all supplementary code/materials have been shared with the team.\n* *Questions resolved:* Any parked questions from the live session have been answered asynchronously in the team channel.\n\n*Additional Context / Links*\n\n* *Link to Curriculum Ticket:* [Insert Jira Link to \"Create Curriculum\" Task]\n* *Link to Course Materials:* [Insert GitHub/Confluence Link]\n* *Meeting Link:* [Insert Zoom/Teams Link]\n* *Date & Time of Session:* [Insert Date/Time]\n* *Teaching Assistants / Co-hosts:* [Insert Names]",
+                "assignee": null,
+                "priority": {
+                    "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/priority/3",
+                    "iconUrl": "https://jira-python-workshop-hm.atlassian.net/images/icons/priorities/medium_new.svg",
+                    "name": "Medium",
+                    "id": "3"
+                },
+                "updated": "2026-05-26T13:20:40.233-0500",
+                "status": {
+                    "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/status/10002",
+                    "description": "",
+                    "iconUrl": "https://jira-python-workshop-hm.atlassian.net/images/icons/statuses/generic.png",
+                    "name": "Done",
+                    "id": "10002",
+                    "statusCategory": {
+                        "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/statuscategory/3",
+                        "id": 3,
+                        "key": "done",
+                        "colorName": "green",
+                        "name": "Done"
+                    }
+                }
+            }
+        },
+        {
+            "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+            "id": "10004",
+            "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/issue/10004",
+            "key": "SCRUM-5",
+            "fields": {
+                "summary": "Create Curriculum for Box Python Workshop",
+                "created": "2026-05-21T14:47:30.715-0500",
+                "description": "Here is a template for the Python workshop curriculum task. You can copy and paste this into Jira and fill in the bracketed details.\n\nh2. Description\n\nAs part of the ongoing Box initiative, we are planning a dedicated Python Workshop. The purpose of this task is to design, draft, and finalize a comprehensive curriculum that will guide the workshop. The curriculum should be tailored to our target audience's skill level and focused on practical, relevant applications of Python within our team's context.\n\nh2. Objectives\n\n* Define the core learning objectives and takeaways for the workshop.\n* Create a structured syllabus outlining the topics to be covered.\n* Develop engaging, hands-on coding exercises to reinforce learning.\n* Compile all necessary slide decks, documentation, and reference materials.\n\nh2. Action Items / Tasks\n\n* [ ] *Define Scope:* Identify the target audience (e.g., beginners vs. intermediate) and finalize the workshop duration (e.g., 2 hours, half-day).\n* [ ] *Draft Syllabus:* Outline the high-level topics, modules, and time allocations for each section.\n* [ ] *Create Presentation:* Draft the slide deck or primary visual materials to be used during the session.\n* [ ] *Develop Exercises:* Write and test practical, hands-on coding challenges or mini-projects for participants to complete.\n* [ ] *Set Up Environment:* Define the technical prerequisites (e.g., installing Python, IDE setup, or providing a web-based environment like Jupyter Notebooks/Google Colab).\n* [ ] *Peer Review:* Have a technical Subject Matter Expert (SME) or another engineer review the curriculum for accuracy and flow.\n* [ ] *Finalize Materials:* Incorporate review feedback and package all materials in a centralized location.\n\nh2. Acceptance Criteria (Definition of Done)\n\n* *Syllabus approved:* The high-level outline has been reviewed and approved by stakeholders.\n* *Materials completed:* All slides, scripts, and documentation are finished.\n* *Exercises tested:* All coding exercises have working solutions and have been tested for bugs.\n* *Resources centralized:* All files, repositories, or documentation links are attached to this Jira ticket.\n\n*Additional Context / Links*\n\n* *Target Audience Level:* [e.g., Absolute Beginner, Intermediate, Data Focus]\n* *Target Workshop Date:* [Insert Date]\n* *Link to Course Material Folder/Repo:* [Insert GitHub/Confluence/Drive Link]\n* *Assigned Instructor(s):* [Insert Name(s)]",
+                "assignee": null,
+                "priority": {
+                    "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/priority/3",
+                    "iconUrl": "https://jira-python-workshop-hm.atlassian.net/images/icons/priorities/medium_new.svg",
+                    "name": "Medium",
+                    "id": "3"
+                },
+                "updated": "2026-05-26T13:20:00.731-0500",
+                "status": {
+                    "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/status/10002",
+                    "description": "",
+                    "iconUrl": "https://jira-python-workshop-hm.atlassian.net/images/icons/statuses/generic.png",
+                    "name": "Done",
+                    "id": "10002",
+                    "statusCategory": {
+                        "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/statuscategory/3",
+                        "id": 3,
+                        "key": "done",
+                        "colorName": "green",
+                        "name": "Done"
+                    }
+                }
+            }
+        },
+        {
+            "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+            "id": "10001",
+            "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/issue/10001",
+            "key": "SCRUM-2",
+            "fields": {
+                "summary": "Facilitate Box Follow on Session: Jira",
+                "created": "2026-05-21T14:38:16.136-0500",
+                "description": "Here is a template for your follow-on session task. You can copy and paste this directly into Jira and adjust the bracketed information to fit the specific needs of this session.\n\nh2. Description\n\nBased on the outcomes and feedback from the initial Box Sessions, this task is dedicated to organizing and leading a targeted follow-on session focused specifically on *Jira*. The goal is to address specific questions, dive deeper into Jira workflows and best practices, and ensure the team is aligned on how we use the tool moving forward.\n\nh2. Objectives\n\n* Clarify any confusion regarding Jira processes raised during the initial Box Sessions.\n* Provide a deep dive into specific Jira features (e.g., specific board views, advanced JQL, or ticket lifecycles).\n* Facilitate a live Q&A to unblock team members.\n\nh2. Action Items / Tasks\n\n* [ ] *Define Agenda:* Outline the specific topics to be covered based on prior feedback and current pain points.\n* [ ] *Prepare Materials:* Create any necessary slide decks, documentation, or live demo data within a Jira sandbox/test project.\n* [ ] *Schedule Session:* Find a suitable time for the target audience and send out calendar invitations with meeting links (e.g., Zoom/Teams).\n* [ ] *Facilitate:* Host the live follow-on session.\n* [ ] *Record:* Ensure the session is recorded for those who cannot attend live.\n* [ ] *Follow-up:* Distribute the recording, slide deck, and a summary of the Q&A to all invitees.\n\nh2. Acceptance Criteria (Definition of Done)\n\n* *Session hosted:* The Jira follow-on session has been successfully facilitated.\n* *Questions answered:* All major questions raised before and during the session have been addressed.\n* *Resources shared:* The recording and supplementary materials are attached to this ticket and distributed to the team.\n\n*Additional Context / Links*\n\n* *Link to Initial Feedback Report:* [Insert Link to Previous Jira Ticket/Report]\n* *Target Audience:* [e.g., Engineering Team, Product Managers, All Hands]\n* *Meeting Link:* [Insert Zoom/Teams Link]\n* *Date & Time of Session:* [Insert Date/Time]\n* *Link to Recording:* [To be added post-session]",
+                "assignee": {
+                    "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/user?accountId=712020%3Afcf4bd33-21fc-470c-b54d-d08c5a79e707",
+                    "accountId": "712020:fcf4bd33-21fc-470c-b54d-d08c5a79e707",
+                    "emailAddress": "thatcodingguyhayes@gmail.com",
+                    "avatarUrls": {
+                        "48x48": "https://secure.gravatar.com/avatar/e5598bfaafdc96b89f22d7d9fd9cb0a8?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FHI-3.png",
+                        "24x24": "https://secure.gravatar.com/avatar/e5598bfaafdc96b89f22d7d9fd9cb0a8?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FHI-3.png",
+                        "16x16": "https://secure.gravatar.com/avatar/e5598bfaafdc96b89f22d7d9fd9cb0a8?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FHI-3.png",
+                        "32x32": "https://secure.gravatar.com/avatar/e5598bfaafdc96b89f22d7d9fd9cb0a8?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FHI-3.png"
+                    },
+                    "displayName": "Hayes McCardell II",
+                    "active": true,
+                    "timeZone": "America/Chicago",
+                    "accountType": "atlassian"
+                },
+                "priority": null,
+                "updated": "2026-05-26T14:33:22.269-0500",
+                "status": {
+                    "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/status/10001",
+                    "description": "",
+                    "iconUrl": "https://jira-python-workshop-hm.atlassian.net/images/icons/statuses/generic.png",
+                    "name": "In Progress",
+                    "id": "10001",
+                    "statusCategory": {
+                        "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/statuscategory/4",
+                        "id": 4,
+                        "key": "indeterminate",
+                        "colorName": "yellow",
+                        "name": "In Progress"
+                    }
+                }
+            }
+        },
+        {
+            "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+            "id": "10000",
+            "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/issue/10000",
+            "key": "SCRUM-1",
+            "fields": {
+                "summary": "Gather Feedback on Box Sessions",
+                "created": "2026-05-21T14:38:15.387-0500",
+                "description": "The recent \"Box Sessions\" have concluded, and we need to collect feedback from the participants. The goal of this task is to understand what worked well, identify areas for improvement, and gather actionable insights to enhance future sessions.\n\nh2. Objectives\n\n* Create a concise and effective feedback survey.\n* Distribute the survey to all attendees.\n* Compile the results into a summary report for stakeholders.\n\nh2. Action Items / Tasks\n\n* [ ] *Draft Survey:* Create a draft of the feedback form (e.g., via Google Forms, Typeform, or SurveyMonkey) including both quantitative (rating scale) and qualitative (open-ended) questions.\n* [ ] *Review Survey:* Share the draft with [Insert Reviewer Name] for approval.\n* [ ] *Distribute:* Send the finalized survey link to all Box Session participants via [Email/Slack/Teams].\n* [ ] *Follow-up:* Send a gentle reminder 48 hours before the survey deadline to maximize the response rate.\n* [ ] *Analyze:* Review the submitted feedback, look for common themes, and summarize the data.\n* [ ] *Report:* Create a brief summary document or presentation of the findings and attach it to this Jira ticket.\n\nh2. Acceptance Criteria (Definition of Done)\n\n* *Survey sent:* The survey has been successfully delivered to all targeted participants.\n* *Data collected:* A target response rate of at least [Insert Target %] is achieved.\n* *Report generated:* A synthesized feedback report is attached to this ticket or linked in the comments.\n* *Stakeholders informed:* Key takeaways have been shared with the organizing team.\n\n*Additional Context / Links*\n\n* *Link to Participant Roster:* [Insert Link]\n* *Link to Draft Survey:* [Insert Link]\n* *Target Completion Date:* [Insert Date]",
+                "assignee": {
+                    "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/user?accountId=712020%3Afcf4bd33-21fc-470c-b54d-d08c5a79e707",
+                    "accountId": "712020:fcf4bd33-21fc-470c-b54d-d08c5a79e707",
+                    "emailAddress": "thatcodingguyhayes@gmail.com",
+                    "avatarUrls": {
+                        "48x48": "https://secure.gravatar.com/avatar/e5598bfaafdc96b89f22d7d9fd9cb0a8?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FHI-3.png",
+                        "24x24": "https://secure.gravatar.com/avatar/e5598bfaafdc96b89f22d7d9fd9cb0a8?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FHI-3.png",
+                        "16x16": "https://secure.gravatar.com/avatar/e5598bfaafdc96b89f22d7d9fd9cb0a8?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FHI-3.png",
+                        "32x32": "https://secure.gravatar.com/avatar/e5598bfaafdc96b89f22d7d9fd9cb0a8?d=https%3A%2F%2Favatar-management--avatars.us-west-2.prod.public.atl-paas.net%2Finitials%2FHI-3.png"
+                    },
+                    "displayName": "Hayes McCardell II",
+                    "active": true,
+                    "timeZone": "America/Chicago",
+                    "accountType": "atlassian"
+                },
+                "priority": null,
+                "updated": "2026-05-26T13:18:11.419-0500",
+                "status": {
+                    "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/status/10000",
+                    "description": "",
+                    "iconUrl": "https://jira-python-workshop-hm.atlassian.net/images/icons/statuses/generic.png",
+                    "name": "To Do",
+                    "id": "10000",
+                    "statusCategory": {
+                        "self": "https://jira-python-workshop-hm.atlassian.net/rest/api/2/statuscategory/2",
+                        "id": 2,
+                        "key": "new",
+                        "colorName": "blue-gray",
+                        "name": "To Do"
+                    }
+                }
+            }
+        }
+    ],
+    "isLast": true
+}
